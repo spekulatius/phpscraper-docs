@@ -8,6 +8,7 @@
   "devDependencies": {
     "@vuepress/bundler-vite": "^2.0.0-rc.32",
     "@vuepress/plugin-back-to-top": "^2.0.0-rc.138",
+    "@vuepress/plugin-llms": "^2.0.0-rc.138",
     "@vuepress/plugin-pwa": "^2.0.0-rc.138",
     "@vuepress/plugin-seo": "^2.0.0-rc.138",
     "@vuepress/plugin-sitemap": "^2.0.0-rc.138",
