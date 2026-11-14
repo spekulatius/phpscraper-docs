@@ -16,6 +16,10 @@ import vi from './config.theme.vi.js'
 
 const hostname = 'https://phpscraper.de'
 
+// Used for og:image when a page has no `image` in its frontmatter (old social-share fallback image)
+const fallBackImage = 'https://api.imageee.com/bold?text=PHP%20Scraper:%20Bringing%20Simplicity%20back%20to'
+    + '%20Scraping%20and%20Crawling&bg_image=https://images.unsplash.com/photo-1542762933-ab3502717ce7'
+
 export default defineUserConfig({
     dest: 'dist/',
     title: 'PHP Scraper: a web scraping utility for PHP',
@@ -26,11 +30,23 @@ export default defineUserConfig({
         ['meta', { name: 'monetization', content: '$ilp.uphold.com/DrRw6MnEEqBB' }],
     ],
 
+    // The v1 `image` frontmatter is read by @vuepress/plugin-seo as `banner`
+    extendsPage: (page) => {
+        if (page.frontmatter.image && !page.frontmatter.banner) {
+            page.frontmatter.banner = page.frontmatter.image
+        }
+    },
+
     bundler: viteBundler(),
     shouldPrefetch: false,
 
     plugins: [
-        seoPlugin({ hostname, canonical: (page) => hostname + page.path }),
+        seoPlugin({
+            hostname,
+            canonical: (page) => hostname + page.path,
+            fallBackImage,
+            twitterID: 'spekulatius1984',
+        }),
         sitemapPlugin({ hostname, changefreq: 'monthly' }),
         umamiAnalyticsPlugin({
             link: 'https://u.peterthaleikis.com/script.js',
