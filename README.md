@@ -11,7 +11,7 @@ image: https://api.imageee.com/bold?text=PHP%20Scraper:%20a%20web%20utility%20fo
   <a href="https://github.com/spekulatius/PHPScraper">
     <img
       alt="PHP Scraper: Bringing Simplicity back to Scraping and Crawling"
-      src="logo-light.png"
+      src="/logo-light.png"
     />
   </a>
   <p align="center">
