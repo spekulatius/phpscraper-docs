@@ -4,14 +4,13 @@ description: "PHPScraper is a free, open-source PHP library for web scraping and
 image: https://api.imageee.com/bold?text=PHP%20Scraper:%20a%20web%20utility%20for%20PHP&bg_image=https://images.unsplash.com/photo-1542762933-ab3502717ce7
 ---
 
-<center>PHP Scraper: a web utility for PHP</center>
-===================================================
+<h1>PHP Scraper: a web-scraping utility for PHP</h1>
 
 <p align="center">
   <a href="https://github.com/spekulatius/PHPScraper">
     <img
       alt="PHP Scraper: Bringing Simplicity back to Scraping and Crawling"
-      src="logo-light.png"
+      src="/logo-light.png"
     />
   </a>
   <p align="center">
@@ -33,7 +32,7 @@ image: https://api.imageee.com/bold?text=PHP%20Scraper:%20a%20web%20utility%20fo
   </p>
 </p>
 
-PHPScraper is a versatile web-utility for PHP. Its primary objective is to streamline the process of extracting information from websites, allowing you to focus on accomplishing tasks without getting caught up in the complexities of selectors, data structure preparation, and conversion.
+PHPScraper is a versatile web-scraping utility for PHP. Its primary objective is to streamline the process of extracting information from websites, allowing you to focus on accomplishing tasks without getting caught up in the complexities of selectors, data structure preparation, and conversion.
 
 Under the hood, it uses
 
